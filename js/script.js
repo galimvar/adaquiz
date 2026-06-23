@@ -192,13 +192,7 @@ const verifierReponse = (indexChoisi) => {
 
 
 
-// ── TODO : afficherResultats ─────────────────
-// Cette fonction est appelée quand toutes les questions ont été répondues.
-//
-// Ce qu'elle doit faire :
-//   1. Afficher le score dans #score-final (ex. "4 / 7")
-//   2. Afficher un message dans #message-fin selon le score
-//   3. Appeler afficher(ecranResultats) pour passer à l'écran résultats
+
 
 
 
@@ -234,21 +228,29 @@ const afficherResultats = () => {
     texteScore.textContent = score + " / " + questions.length;
 
     switch(score) {
-    case 0 : document.getElementById("commentaire").textContent = "Triple buse!"; break;
-    case 1 : document.getElementById("commentaire").textContent = "Troll !";
-    break;
-    case 2 : document.getElementById ("commentaire").textContent = "Recalé !";
-    break;
-    case 3 : document.getElementById ("commentaire").textContent = "Désolant !";
-    break;
-    case 4 : document.getElementById ("commentaire").textContent = "Piètre !";
-    break;
-    case 5 : document.getElementById ("commentaire").textContent = "Acceptable !";
-    break;
-    case 6 : document.getElementById ("commentaire").textContent = "Effort exceptionnel !";
-    break;
-    case 7 : document.getElementById ("commentaire").textContent = "Optimal !";
-    break;
+        case 0 : document.getElementById("commentaire").textContent = "Triple buse!"; 
+        break;
+
+        case 1 : document.getElementById("commentaire").textContent = "Troll !";
+        break;
+        
+        case 2 : document.getElementById ("commentaire").textContent = "Recalé !";
+        break;
+
+        case 3 : document.getElementById ("commentaire").textContent = "Désolant !";
+        break;
+
+        case 4 : document.getElementById ("commentaire").textContent = "Piètre !";
+        break;
+
+        case 5 : document.getElementById ("commentaire").textContent = "Acceptable !";
+        break;
+
+        case 6 : document.getElementById ("commentaire").textContent = "Effort exceptionnel !";
+        break;
+        
+        case 7 : document.getElementById ("commentaire").textContent = "Optimal !";
+        break;
     };
     
 
@@ -267,6 +269,10 @@ const afficherResultats = () => {
     //initialise au clic la fonction pour relancer le quizz
     btn_restart.onclick = () => { restart() };
 };
+
+
+
+
 
 // ── écouteurs d'événements ───────────
 btnCommencer.addEventListener("click", () => {

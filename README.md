@@ -15,8 +15,16 @@ Après téléchargement du repo, l'ouvrir avec un serveur
 ```bash
 npx live-server
 ```
+Ouvrir ensuite `http://localhost:8080`
 
-Ouvrir ensuite `http://localhost:8080`.
+
+
+
+Ou avec le live server de votre VS Code
+
+
+
+
 
 > ⚠️ Ne pas ouvrir `index.html` directement dans le navigateur — `fetch` ne fonctionne pas sans serveur local.
 
